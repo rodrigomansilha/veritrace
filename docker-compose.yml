@@ -1,0 +1,41 @@
+services:
+  pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pcap-llm:latest
+    container_name: pcap-llm
+    ports:
+      - "8888:8888"       # Jupyter Lab
+    volumes:
+      # ── Live-edit: scripts and notebooks sync instantly ──────────
+      - ./notebooks:/workspace/notebooks
+      - ./scripts:/workspace/scripts
+      # ── Data: PCAPs, labels, parquet files ───────────────────────
+      - ./data:/workspace/data
+      # ── DuckDB database persists across container restarts ────────
+      - ./db:/workspace/db
+    environment:
+      # ── API keys — set in .env file, never hardcoded ─────────────
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      # ── Pipeline config ──────────────────────────────────────────
+      - DATA_DIR=/workspace/data
+      - DB_PATH=/workspace/db/mawi.duckdb
+      - PYTHONPATH=/workspace/scripts
+    # Keep container running even if Jupyter crashes
+    restart: unless-stopped
+    # Resource limits — M4 Pro 24GB, leave headroom for macOS
+    deploy:
+      resources:
+        limits:
+          memory: 16g
+
+  # ── Optional: lightweight SQL UI for DuckDB exploration ─────────
+  # Uncomment if you want a browser-based SQL interface
+  # duckdb-ui:
+  #   image: ghcr.io/duckdb/duckdb-ui:latest
+  #   ports:
+  #     - "4213:4213"
+  #   volumes:
+  #     - ./db:/data
