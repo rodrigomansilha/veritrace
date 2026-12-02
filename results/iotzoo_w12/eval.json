@@ -1,0 +1,898 @@
+{
+  "trace": "iotzoo_w12",
+  "pipeline_version": "2.0",
+  "mawilab_rows": null,
+  "flow_levels": {
+    "flow": {
+      "idle_timeout": 15,
+      "active_timeout": 60,
+      "flows": 3620,
+      "coverage_pct": 100.0,
+      "sql_jaccard": {
+        "Q1": {
+          "shared": 10,
+          "jaccard": 1.0
+        },
+        "Q4": {
+          "shared": 5,
+          "jaccard": 0.333
+        },
+        "Q5": {
+          "shared": 0,
+          "jaccard": null
+        }
+      },
+      "sql_jaccard_untied": {
+        "Q1": {
+          "shared": 9,
+          "jaccard": 1.0
+        },
+        "Q4": {
+          "shared": 5,
+          "jaccard": 1.0
+        },
+        "Q5": {
+          "shared": 0,
+          "jaccard": null
+        }
+      },
+      "burst_max_ratio_flow_over_packet": 0.991
+    }
+  },
+  "baseline_sql": {
+    "packet": {
+      "mawilab_src": null,
+      "mawilab_any": null,
+      "n_flagged": 10
+    },
+    "flow": {
+      "mawilab_src": null,
+      "mawilab_any": null,
+      "n_flagged": 10
+    }
+  },
+  "llm_summary": [
+    {
+      "trace": "iotzoo_w12",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "flow",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 2.3941,
+        "sd": 0.2818,
+        "ci95": 0.247,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 573.6,
+        "sd": 67.047,
+        "ci95": 58.7693,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2283,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.62,
+        "sd": 0.1095,
+        "ci95": 0.096,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.5,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 6.2,
+        "sd": 1.0954,
+        "ci95": 0.9602,
+        "n": 5
+      },
+      "false_alarm_any": {
+        "mean": 0.8,
+        "sd": 0.4472,
+        "ci95": 0.392,
+        "n": 5
+      },
+      "false_alarm_ips": {
+        "mean": 1.6,
+        "sd": 0.8944,
+        "ci95": 0.784,
+        "n": 5
+      },
+      "empty_answer_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "flow",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 1.9467,
+        "sd": 0.2805,
+        "ci95": 0.2458,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 468.6,
+        "sd": 71.3814,
+        "ci95": 62.5685,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2211,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.2,
+        "sd": 0.4472,
+        "ci95": 0.392,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.2,
+        "sd": 0.4472,
+        "ci95": 0.392,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 3.6294,
+        "sd": 0.2384,
+        "ci95": 0.209,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 879.4,
+        "sd": 58.9814,
+        "ci95": 51.6994,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2229,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.98,
+        "sd": 0.0447,
+        "ci95": 0.0392,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.98,
+        "sd": 0.0447,
+        "ci95": 0.0392,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 9.8,
+        "sd": 0.4472,
+        "ci95": 0.392,
+        "n": 5
+      },
+      "false_alarm_any": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "false_alarm_ips": {
+        "mean": 2.4,
+        "sd": 1.3416,
+        "ci95": 1.176,
+        "n": 5
+      },
+      "empty_answer_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 1.7188,
+        "sd": 0.1058,
+        "ci95": 0.0927,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 413,
+        "sd": 9.083,
+        "ci95": 7.9616,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2157,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.2,
+        "sd": 0.4472,
+        "ci95": 0.392,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "gemma4:31b",
+      "level": "flow",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 16.3112,
+        "sd": 3.2868,
+        "ci95": 2.881,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 2388,
+        "sd": 522.7739,
+        "ci95": 458.2315,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2683,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.2,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.1,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 2.6,
+        "sd": 0.5477,
+        "ci95": 0.4801,
+        "n": 5
+      },
+      "false_alarm_any": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "false_alarm_ips": {
+        "mean": 1,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "empty_answer_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "gemma4:31b",
+      "level": "flow",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 10.0646,
+        "sd": 0.1801,
+        "ci95": 0.1578,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 1436,
+        "sd": 96.4728,
+        "ci95": 84.5621,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2608,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "gemma4:31b",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 16.7751,
+        "sd": 4.6642,
+        "ci95": 4.0884,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 2466.4,
+        "sd": 800.2336,
+        "ci95": 701.4357,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2605,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.12,
+        "sd": 0.0447,
+        "ci95": 0.0392,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.12,
+        "sd": 0.0447,
+        "ci95": 0.0392,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 2.4,
+        "sd": 0.8944,
+        "ci95": 0.784,
+        "n": 5
+      },
+      "false_alarm_any": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "false_alarm_ips": {
+        "mean": 1,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "empty_answer_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "gemma4:31b",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 9.9535,
+        "sd": 0.734,
+        "ci95": 0.6434,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 1505.6,
+        "sd": 191.2114,
+        "ci95": 167.6042,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2530,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "qwen3.8:latest",
+      "level": "flow",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 4.81,
+        "sd": 1.2729,
+        "ci95": 1.1157,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 997.8,
+        "sd": 345.842,
+        "ci95": 303.1439,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2925,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.42,
+        "sd": 0.0447,
+        "ci95": 0.0392,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.2,
+        "sd": 0.1414,
+        "ci95": 0.124,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 7.8,
+        "sd": 3.0332,
+        "ci95": 2.6587,
+        "n": 5
+      },
+      "false_alarm_any": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "false_alarm_ips": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "empty_answer_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "qwen3.8:latest",
+      "level": "flow",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 5.6949,
+        "sd": 0.5154,
+        "ci95": 0.4518,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 946.6,
+        "sd": 88.8921,
+        "ci95": 77.9173,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2853,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 0.9778,
+        "sd": 0.0497,
+        "ci95": 0.0436,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "qwen3.8:latest",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 4.9072,
+        "sd": 0.0948,
+        "ci95": 0.0831,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 969.4,
+        "sd": 18.7697,
+        "ci95": 16.4523,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2844,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.6,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.6,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 8,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "false_alarm_any": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "false_alarm_ips": {
+        "mean": 0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "empty_answer_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "iotzoo_w12",
+      "model": "qwen3.8:latest",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 5.6705,
+        "sd": 0.731,
+        "ci95": 0.6408,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 936.4,
+        "sd": 91.0676,
+        "ci95": 79.8242,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2772,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    }
+  ],
+  "timings": {
+    "parse_wall_s": 7.702,
+    "duckdb_load_packets_s": 0.468,
+    "parse_cpu_s": 7.31,
+    "stage_parse_wall_s": 8.219,
+    "nfstream_i15_a60_s": 1.716,
+    "duckdb_load_flows_s": 0.01,
+    "stage_flows_wall_s": 1.762,
+    "sql_packet_Q1_s": 0.006,
+    "sql_packet_Q2_s": 0.002,
+    "sql_packet_Q3_s": 0.003,
+    "sql_packet_Q4_s": 0.009,
+    "sql_packet_Q5_s": 0.004,
+    "sql_packet_Q6_s": 0.005,
+    "sql_packet_Q7_s": 0.053,
+    "sql_flow_Q1_s": 0.001,
+    "sql_flow_Q2_s": 0.0,
+    "sql_flow_Q3_s": 0.001,
+    "sql_flow_Q4_s": 0.002,
+    "sql_flow_Q5_s": 0.001,
+    "sql_flow_Q6_s": 0.005,
+    "sql_flow_Q7_s": 0.012,
+    "stage_sql_wall_s": 0.148,
+    "stage_llm_wall_s": 265.528,
+    "stage_eval_wall_s": 0.009
+  }
+}

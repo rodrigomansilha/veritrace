@@ -1,0 +1,92 @@
+NETWORK TRAFFIC ANALYSIS CONTEXT
+================================================
+Trace      : IoT testbed (emulated IoT devices on a Docker bridge network: urban, industrial, e-health, smart farming), capture window iotzoo_w20, 15 minutes
+Data level : PACKET-LEVEL (every packet)
+Duration   : 900.0 s
+Total pkts : 1,050,763
+Total flows: n/a
+NOTE: Internet measurement probers (e.g. USC/ANT census) typically send ICMP echo, ~1 packet per destination, at a near-constant rate (low rate_cv) to millions of destinations; Q7.steady_sweep flags this.
+NOTE: Q4 distinct_dsts counts destination IP addresses (not ports); distinct_dports counts ports.
+
+Q1 — Top source IPs by packets SENT:
+ rank      src_ip  pkts_sent  bytes_sent  pct_of_total_pkts
+    1  10.0.0.100     367565    19210358              34.98
+    2   10.0.0.21     291534   404806140              27.74
+    3  10.0.0.254     213045    84725709              20.28
+    4 172.17.0.43      14760    12262848               1.40
+    5 172.17.0.31      11710     3913624               1.11
+    6 172.17.0.32      10396     3535358               0.99
+    7 172.17.0.20       9170     2961752               0.87
+    8 172.17.0.26       8240     2638968               0.78
+    9 172.17.0.25       8234     2628724               0.78
+   10 172.17.0.27       8234     2648238               0.78
+
+Q2 — Protocol distribution:
+ rank  proto  proto_num   pkts  pkt_pct     bytes  byte_pct
+    1    TCP          6 757605    72.10 166502271     29.13
+    2    UDP         17 291819    27.77 404881455     70.85
+    3   ICMP          1   1220     0.12    102480      0.02
+    4     89         89    103     0.01      8240      0.00
+    5 ICMPv6         58     16     0.00      1048      0.00
+
+Q3 — Top 15 destination ports (packets sent TO the port):
+ rank  dst_port   pkts  pct_of_total_pkts
+    1      1883 390414              37.16
+    2      8000 291056              27.70
+    3     46943  29135               2.77
+    4     52253  25935               2.47
+    5     45385  25925               2.47
+    6     43271  22850               2.17
+    7     48205  20525               1.95
+    8     57627  20510               1.95
+    9     42957  20510               1.95
+   10     37225  19630               1.87
+   11     54617  18485               1.76
+   12     50573  18025               1.72
+   13     43473  17275               1.64
+   14     48847  17235               1.64
+   15     55363  16025               1.53
+
+Q4 — Top source IPs by distinct destination IPs (fan-out):
+ rank                    src_ip  distinct_dsts  pkts_sent  pct_of_total_pkts
+    1                10.0.0.100             42     367565              34.98
+    2  2804:1f20:704:3c0::4:182              4          4               0.00
+    3              143.54.4.182              4          4               0.00
+    4 fe80::be24:11ff:fef5:9c4e              3         11               0.00
+    5  fe80::2de:fbff:fe57:a6c4              2          5               0.00
+    6               172.17.0.27              1       8234               0.78
+    7                 10.0.0.14              1       5282               0.50
+    8               172.17.0.38              1        420               0.04
+    9               172.17.0.42              1       6750               0.64
+   10   2001:12d0:2040:229::210              1          1               0.00
+
+Q5 — Top source IPs by unanswered TCP SYN attempts (SYN with no SYN-ACK on the same 4-tuple):
+Empty DataFrame
+Columns: [rank, src_ip, unanswered_attempts, unanswered_syn_pkts, distinct_dsts, distinct_dports]
+Index: []
+
+Q6 — Top 5-second burst windows (>500 pkts):
+ rank     src_ip  window_start  pkts_in_window
+    1 10.0.0.100    1775701125            2270
+    2 10.0.0.100    1775701505            2226
+    3 10.0.0.100    1775701545            2222
+    4 10.0.0.100    1775701180            2213
+    5 10.0.0.100    1775701290            2199
+    6 10.0.0.100    1775701965            2195
+    7 10.0.0.100    1775701530            2190
+    8 10.0.0.100    1775701485            2190
+    9 10.0.0.100    1775701230            2184
+   10 10.0.0.100    1775701475            2184
+
+Q7 — Behaviour features of candidate IPs (union of Q4 and Q5):
+ rank                    src_ip  pkts_sent  distinct_dsts  distinct_dports  pkts_per_dst dominant_proto  dominant_proto_pct  rate_cv  active_windows  steady_sweep
+    1                10.0.0.100     367565             42             2214       8751.55            TCP                99.8    0.076             181         False
+    2              143.54.4.182          4              4                1          1.00            UDP               100.0    0.000               4         False
+    3  2804:1f20:704:3c0::4:182          4              4                2          1.00            UDP                75.0    0.000               4         False
+    4 fe80::be24:11ff:fef5:9c4e         11              3                2          3.67            UDP                72.7    0.000              11         False
+    5  fe80::2de:fbff:fe57:a6c4          5              2                1          2.50         ICMPv6               100.0    0.000               5         False
+    6                 10.0.0.14       5282              1                2       5282.00            TCP                98.9    0.273             180         False
+    7               172.17.0.27       8234              1                1       8234.00            TCP               100.0    0.161             181         False
+    8               172.17.0.38        420              1                1        420.00            TCP               100.0    0.474             180         False
+    9               172.17.0.42       6750              1                1       6750.00            TCP               100.0    0.167             180         False
+   10   2001:12d0:2040:229::210          1              1                1          1.00            UDP               100.0      NaN               1         False

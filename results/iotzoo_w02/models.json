@@ -1,0 +1,16 @@
+{
+  "gemma4:31b": {
+    "details": {
+      "parent_model": "dhiltgen/gemma4:31b-it-mtp-q4_K_M-llamacpp",
+      "format": "gguf",
+      "family": "gemma4",
+      "families": [
+        "gemma4"
+      ],
+      "parameter_size": "30.7B",
+      "quantization_level": "Q4_K_M",
+      "runner": "llamacpp"
+    },
+    "modified_at": "2026-11-25T20:52:52.600477141Z"
+  }
+}

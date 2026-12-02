@@ -1,0 +1,1024 @@
+{
+  "packet": {
+    "totals": {
+      "pkts": 1063379,
+      "flows": null,
+      "duration": 899.9573349952698,
+      "coverage_pct": 100.0
+    },
+    "query_seconds": {
+      "Q1": 0.006,
+      "Q2": 0.002,
+      "Q3": 0.003,
+      "Q4": 0.009,
+      "Q5": 0.004,
+      "Q6": 0.006,
+      "Q7": 0.056
+    },
+    "candidates": [
+      "10.0.0.100",
+      "143.54.4.182",
+      "2804:1f20:704:3c0::4:182",
+      "fe80::2de:fbff:fe57:a6c4",
+      "fe80::be24:11ff:fef5:9c4e",
+      "172.17.0.26",
+      "172.17.0.19",
+      "172.17.0.24",
+      "0.0.0.0",
+      "10.0.0.17"
+    ],
+    "tables": {
+      "Q1": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "pkts_sent": 374113,
+          "bytes_sent": 19553308,
+          "pct_of_total_pkts": 35.18
+        },
+        {
+          "rank": 2,
+          "src_ip": "10.0.0.21",
+          "pkts_sent": 291458,
+          "bytes_sent": 404701280,
+          "pct_of_total_pkts": 27.41
+        },
+        {
+          "rank": 3,
+          "src_ip": "10.0.0.254",
+          "pkts_sent": 216369,
+          "bytes_sent": 85572246,
+          "pct_of_total_pkts": 20.35
+        },
+        {
+          "rank": 4,
+          "src_ip": "172.17.0.43",
+          "pkts_sent": 14744,
+          "bytes_sent": 12201864,
+          "pct_of_total_pkts": 1.39
+        },
+        {
+          "rank": 5,
+          "src_ip": "172.17.0.31",
+          "pkts_sent": 12732,
+          "bytes_sent": 4208146,
+          "pct_of_total_pkts": 1.2
+        },
+        {
+          "rank": 6,
+          "src_ip": "172.17.0.32",
+          "pkts_sent": 11280,
+          "bytes_sent": 3844272,
+          "pct_of_total_pkts": 1.06
+        },
+        {
+          "rank": 7,
+          "src_ip": "172.17.0.20",
+          "pkts_sent": 9294,
+          "bytes_sent": 2968208,
+          "pct_of_total_pkts": 0.87
+        },
+        {
+          "rank": 8,
+          "src_ip": "172.17.0.26",
+          "pkts_sent": 8304,
+          "bytes_sent": 2640524,
+          "pct_of_total_pkts": 0.78
+        },
+        {
+          "rank": 9,
+          "src_ip": "172.17.0.25",
+          "pkts_sent": 8302,
+          "bytes_sent": 2634174,
+          "pct_of_total_pkts": 0.78
+        },
+        {
+          "rank": 10,
+          "src_ip": "172.17.0.27",
+          "pkts_sent": 8292,
+          "bytes_sent": 2650510,
+          "pct_of_total_pkts": 0.78
+        }
+      ],
+      "Q2": [
+        {
+          "rank": 1,
+          "proto": "TCP",
+          "proto_num": 6,
+          "pkts": 770301,
+          "pkt_pct": 72.44,
+          "bytes": 168421588,
+          "byte_pct": 29.38
+        },
+        {
+          "rank": 2,
+          "proto": "UDP",
+          "proto_num": 17,
+          "pkts": 291742,
+          "pkt_pct": 27.44,
+          "bytes": 404776249,
+          "byte_pct": 70.6
+        },
+        {
+          "rank": 3,
+          "proto": "ICMP",
+          "proto_num": 1,
+          "pkts": 1210,
+          "pkt_pct": 0.11,
+          "bytes": 101640,
+          "byte_pct": 0.02
+        },
+        {
+          "rank": 4,
+          "proto": "89",
+          "proto_num": 89,
+          "pkts": 102,
+          "pkt_pct": 0.01,
+          "bytes": 8160,
+          "byte_pct": 0.0
+        },
+        {
+          "rank": 5,
+          "proto": "ICMPv6",
+          "proto_num": 58,
+          "pkts": 24,
+          "pkt_pct": 0.0,
+          "bytes": 1528,
+          "byte_pct": 0.0
+        }
+      ],
+      "Q3": [
+        {
+          "rank": 1,
+          "dst_port": 1883,
+          "pkts": 396557,
+          "pct_of_total_pkts": 37.29
+        },
+        {
+          "rank": 2,
+          "dst_port": 8000,
+          "pkts": 290982,
+          "pct_of_total_pkts": 27.36
+        },
+        {
+          "rank": 3,
+          "dst_port": 46943,
+          "pkts": 31800,
+          "pct_of_total_pkts": 2.99
+        },
+        {
+          "rank": 4,
+          "dst_port": 45385,
+          "pkts": 28145,
+          "pct_of_total_pkts": 2.65
+        },
+        {
+          "rank": 5,
+          "dst_port": 52253,
+          "pkts": 25890,
+          "pct_of_total_pkts": 2.43
+        },
+        {
+          "rank": 6,
+          "dst_port": 43271,
+          "pkts": 23200,
+          "pct_of_total_pkts": 2.18
+        },
+        {
+          "rank": 7,
+          "dst_port": 42957,
+          "pkts": 20722,
+          "pct_of_total_pkts": 1.95
+        },
+        {
+          "rank": 8,
+          "dst_port": 48205,
+          "pkts": 20720,
+          "pct_of_total_pkts": 1.95
+        },
+        {
+          "rank": 9,
+          "dst_port": 57627,
+          "pkts": 20685,
+          "pct_of_total_pkts": 1.95
+        },
+        {
+          "rank": 10,
+          "dst_port": 37225,
+          "pkts": 19740,
+          "pct_of_total_pkts": 1.86
+        },
+        {
+          "rank": 11,
+          "dst_port": 54617,
+          "pkts": 18490,
+          "pct_of_total_pkts": 1.74
+        },
+        {
+          "rank": 12,
+          "dst_port": 50573,
+          "pkts": 17970,
+          "pct_of_total_pkts": 1.69
+        },
+        {
+          "rank": 13,
+          "dst_port": 48847,
+          "pkts": 17515,
+          "pct_of_total_pkts": 1.65
+        },
+        {
+          "rank": 14,
+          "dst_port": 43473,
+          "pkts": 17440,
+          "pct_of_total_pkts": 1.64
+        },
+        {
+          "rank": 15,
+          "dst_port": 35547,
+          "pkts": 15785,
+          "pct_of_total_pkts": 1.48
+        }
+      ],
+      "Q4": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "distinct_dsts": 42,
+          "pkts_sent": 374113,
+          "pct_of_total_pkts": 35.18
+        },
+        {
+          "rank": 2,
+          "src_ip": "143.54.4.182",
+          "distinct_dsts": 4,
+          "pkts_sent": 4,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 3,
+          "src_ip": "2804:1f20:704:3c0::4:182",
+          "distinct_dsts": 3,
+          "pkts_sent": 3,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 4,
+          "src_ip": "fe80::2de:fbff:fe57:a6c4",
+          "distinct_dsts": 2,
+          "pkts_sent": 7,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 5,
+          "src_ip": "fe80::be24:11ff:fef5:9c4e",
+          "distinct_dsts": 2,
+          "pkts_sent": 13,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 6,
+          "src_ip": "172.17.0.26",
+          "distinct_dsts": 1,
+          "pkts_sent": 8304,
+          "pct_of_total_pkts": 0.78
+        },
+        {
+          "rank": 7,
+          "src_ip": "172.17.0.19",
+          "distinct_dsts": 1,
+          "pkts_sent": 7174,
+          "pct_of_total_pkts": 0.67
+        },
+        {
+          "rank": 8,
+          "src_ip": "172.17.0.24",
+          "distinct_dsts": 1,
+          "pkts_sent": 7012,
+          "pct_of_total_pkts": 0.66
+        },
+        {
+          "rank": 9,
+          "src_ip": "0.0.0.0",
+          "distinct_dsts": 1,
+          "pkts_sent": 196,
+          "pct_of_total_pkts": 0.02
+        },
+        {
+          "rank": 10,
+          "src_ip": "10.0.0.17",
+          "distinct_dsts": 1,
+          "pkts_sent": 2720,
+          "pct_of_total_pkts": 0.26
+        }
+      ],
+      "Q5": [],
+      "Q6": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707855,
+          "pkts_in_window": 2286
+        },
+        {
+          "rank": 2,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707825,
+          "pkts_in_window": 2284
+        },
+        {
+          "rank": 3,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707895,
+          "pkts_in_window": 2272
+        },
+        {
+          "rank": 4,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707975,
+          "pkts_in_window": 2266
+        },
+        {
+          "rank": 5,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707910,
+          "pkts_in_window": 2263
+        },
+        {
+          "rank": 6,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707790,
+          "pkts_in_window": 2261
+        },
+        {
+          "rank": 7,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707795,
+          "pkts_in_window": 2260
+        },
+        {
+          "rank": 8,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707915,
+          "pkts_in_window": 2255
+        },
+        {
+          "rank": 9,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707835,
+          "pkts_in_window": 2254
+        },
+        {
+          "rank": 10,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775708030,
+          "pkts_in_window": 2251
+        }
+      ],
+      "Q7": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "pkts_sent": 374113,
+          "distinct_dsts": 42,
+          "distinct_dports": 2222,
+          "pkts_per_dst": 8907.45,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 99.8,
+          "rate_cv": 0.084,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 2,
+          "src_ip": "143.54.4.182",
+          "pkts_sent": 4,
+          "distinct_dsts": 4,
+          "distinct_dports": 1,
+          "pkts_per_dst": 1.0,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.0,
+          "active_windows": 4,
+          "steady_sweep": false
+        },
+        {
+          "rank": 3,
+          "src_ip": "2804:1f20:704:3c0::4:182",
+          "pkts_sent": 3,
+          "distinct_dsts": 3,
+          "distinct_dports": 1,
+          "pkts_per_dst": 1.0,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.0,
+          "active_windows": 3,
+          "steady_sweep": false
+        },
+        {
+          "rank": 4,
+          "src_ip": "fe80::2de:fbff:fe57:a6c4",
+          "pkts_sent": 7,
+          "distinct_dsts": 2,
+          "distinct_dports": 1,
+          "pkts_per_dst": 3.5,
+          "dominant_proto": "ICMPv6",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.0,
+          "active_windows": 7,
+          "steady_sweep": false
+        },
+        {
+          "rank": 5,
+          "src_ip": "fe80::be24:11ff:fef5:9c4e",
+          "pkts_sent": 13,
+          "distinct_dsts": 2,
+          "distinct_dports": 2,
+          "pkts_per_dst": 6.5,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 61.5,
+          "rate_cv": 0.0,
+          "active_windows": 13,
+          "steady_sweep": false
+        },
+        {
+          "rank": 6,
+          "src_ip": "172.17.0.19",
+          "pkts_sent": 7174,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 7174.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.073,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 7,
+          "src_ip": "172.17.0.26",
+          "pkts_sent": 8304,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 8304.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.188,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 8,
+          "src_ip": "172.17.0.24",
+          "pkts_sent": 7012,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 7012.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.183,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 9,
+          "src_ip": "0.0.0.0",
+          "pkts_sent": 196,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 196.0,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.384,
+          "active_windows": 145,
+          "steady_sweep": false
+        },
+        {
+          "rank": 10,
+          "src_ip": "10.0.0.17",
+          "pkts_sent": 2720,
+          "distinct_dsts": 1,
+          "distinct_dports": 2,
+          "pkts_per_dst": 2720.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 98.9,
+          "rate_cv": 0.259,
+          "active_windows": 170,
+          "steady_sweep": false
+        }
+      ]
+    },
+    "context_chars": 6009
+  },
+  "flow": {
+    "totals": {
+      "pkts": 1063379,
+      "flows": 3671,
+      "duration": 899.9573349952698,
+      "coverage_pct": 100.0,
+      "idle_timeout": 15,
+      "active_timeout": 60
+    },
+    "query_seconds": {
+      "Q1": 0.001,
+      "Q2": 0.0,
+      "Q3": 0.001,
+      "Q4": 0.002,
+      "Q5": 0.001,
+      "Q6": 0.005,
+      "Q7": 0.012
+    },
+    "candidates": [
+      "10.0.0.100",
+      "143.54.4.182",
+      "2804:1f20:704:3c0::4:182",
+      "fe80::2de:fbff:fe57:a6c4",
+      "fe80::be24:11ff:fef5:9c4e",
+      "172.17.0.19",
+      "172.17.0.24",
+      "172.17.0.26",
+      "10.0.0.17",
+      "0.0.0.0"
+    ],
+    "tables": {
+      "Q1": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "pkts_sent": 374113,
+          "bytes_sent": 19553308,
+          "pct_of_total_pkts": 35.18
+        },
+        {
+          "rank": 2,
+          "src_ip": "10.0.0.21",
+          "pkts_sent": 291458,
+          "bytes_sent": 404701280,
+          "pct_of_total_pkts": 27.41
+        },
+        {
+          "rank": 3,
+          "src_ip": "10.0.0.254",
+          "pkts_sent": 216369,
+          "bytes_sent": 85572246,
+          "pct_of_total_pkts": 20.35
+        },
+        {
+          "rank": 4,
+          "src_ip": "172.17.0.43",
+          "pkts_sent": 14744,
+          "bytes_sent": 12201864,
+          "pct_of_total_pkts": 1.39
+        },
+        {
+          "rank": 5,
+          "src_ip": "172.17.0.31",
+          "pkts_sent": 12732,
+          "bytes_sent": 4208146,
+          "pct_of_total_pkts": 1.2
+        },
+        {
+          "rank": 6,
+          "src_ip": "172.17.0.32",
+          "pkts_sent": 11280,
+          "bytes_sent": 3844272,
+          "pct_of_total_pkts": 1.06
+        },
+        {
+          "rank": 7,
+          "src_ip": "172.17.0.20",
+          "pkts_sent": 9294,
+          "bytes_sent": 2968208,
+          "pct_of_total_pkts": 0.87
+        },
+        {
+          "rank": 8,
+          "src_ip": "172.17.0.26",
+          "pkts_sent": 8304,
+          "bytes_sent": 2640524,
+          "pct_of_total_pkts": 0.78
+        },
+        {
+          "rank": 9,
+          "src_ip": "172.17.0.25",
+          "pkts_sent": 8302,
+          "bytes_sent": 2634174,
+          "pct_of_total_pkts": 0.78
+        },
+        {
+          "rank": 10,
+          "src_ip": "172.17.0.27",
+          "pkts_sent": 8292,
+          "bytes_sent": 2650510,
+          "pct_of_total_pkts": 0.78
+        }
+      ],
+      "Q2": [
+        {
+          "rank": 1,
+          "proto": "TCP",
+          "proto_num": 6,
+          "pkts": 770301,
+          "pkt_pct": 72.44,
+          "bytes": 168421588,
+          "byte_pct": 29.38
+        },
+        {
+          "rank": 2,
+          "proto": "UDP",
+          "proto_num": 17,
+          "pkts": 291742,
+          "pkt_pct": 27.44,
+          "bytes": 404776249,
+          "byte_pct": 70.6
+        },
+        {
+          "rank": 3,
+          "proto": "ICMP",
+          "proto_num": 1,
+          "pkts": 1210,
+          "pkt_pct": 0.11,
+          "bytes": 101640,
+          "byte_pct": 0.02
+        },
+        {
+          "rank": 4,
+          "proto": "89",
+          "proto_num": 89,
+          "pkts": 102,
+          "pkt_pct": 0.01,
+          "bytes": 8160,
+          "byte_pct": 0.0
+        },
+        {
+          "rank": 5,
+          "proto": "ICMPv6",
+          "proto_num": 58,
+          "pkts": 24,
+          "pkt_pct": 0.0,
+          "bytes": 1528,
+          "byte_pct": 0.0
+        }
+      ],
+      "Q3": [
+        {
+          "rank": 1,
+          "dst_port": 1883,
+          "pkts": 396557,
+          "pct_of_total_pkts": 37.29
+        },
+        {
+          "rank": 2,
+          "dst_port": 8000,
+          "pkts": 290982,
+          "pct_of_total_pkts": 27.36
+        },
+        {
+          "rank": 3,
+          "dst_port": 46943,
+          "pkts": 31800,
+          "pct_of_total_pkts": 2.99
+        },
+        {
+          "rank": 4,
+          "dst_port": 45385,
+          "pkts": 28145,
+          "pct_of_total_pkts": 2.65
+        },
+        {
+          "rank": 5,
+          "dst_port": 52253,
+          "pkts": 25890,
+          "pct_of_total_pkts": 2.43
+        },
+        {
+          "rank": 6,
+          "dst_port": 43271,
+          "pkts": 23200,
+          "pct_of_total_pkts": 2.18
+        },
+        {
+          "rank": 7,
+          "dst_port": 42957,
+          "pkts": 20722,
+          "pct_of_total_pkts": 1.95
+        },
+        {
+          "rank": 8,
+          "dst_port": 48205,
+          "pkts": 20720,
+          "pct_of_total_pkts": 1.95
+        },
+        {
+          "rank": 9,
+          "dst_port": 57627,
+          "pkts": 20685,
+          "pct_of_total_pkts": 1.95
+        },
+        {
+          "rank": 10,
+          "dst_port": 37225,
+          "pkts": 19740,
+          "pct_of_total_pkts": 1.86
+        },
+        {
+          "rank": 11,
+          "dst_port": 54617,
+          "pkts": 18490,
+          "pct_of_total_pkts": 1.74
+        },
+        {
+          "rank": 12,
+          "dst_port": 50573,
+          "pkts": 17970,
+          "pct_of_total_pkts": 1.69
+        },
+        {
+          "rank": 13,
+          "dst_port": 48847,
+          "pkts": 17515,
+          "pct_of_total_pkts": 1.65
+        },
+        {
+          "rank": 14,
+          "dst_port": 43473,
+          "pkts": 17440,
+          "pct_of_total_pkts": 1.64
+        },
+        {
+          "rank": 15,
+          "dst_port": 35547,
+          "pkts": 15785,
+          "pct_of_total_pkts": 1.48
+        }
+      ],
+      "Q4": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "distinct_dsts": 42,
+          "pkts_sent": 374113,
+          "pct_of_total_pkts": 35.18
+        },
+        {
+          "rank": 2,
+          "src_ip": "143.54.4.182",
+          "distinct_dsts": 4,
+          "pkts_sent": 4,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 3,
+          "src_ip": "2804:1f20:704:3c0::4:182",
+          "distinct_dsts": 3,
+          "pkts_sent": 3,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 4,
+          "src_ip": "fe80::2de:fbff:fe57:a6c4",
+          "distinct_dsts": 2,
+          "pkts_sent": 7,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 5,
+          "src_ip": "fe80::be24:11ff:fef5:9c4e",
+          "distinct_dsts": 2,
+          "pkts_sent": 13,
+          "pct_of_total_pkts": 0.0
+        },
+        {
+          "rank": 6,
+          "src_ip": "172.17.0.19",
+          "distinct_dsts": 1,
+          "pkts_sent": 7174,
+          "pct_of_total_pkts": 0.67
+        },
+        {
+          "rank": 7,
+          "src_ip": "172.17.0.24",
+          "distinct_dsts": 1,
+          "pkts_sent": 7012,
+          "pct_of_total_pkts": 0.66
+        },
+        {
+          "rank": 8,
+          "src_ip": "172.17.0.26",
+          "distinct_dsts": 1,
+          "pkts_sent": 8304,
+          "pct_of_total_pkts": 0.78
+        },
+        {
+          "rank": 9,
+          "src_ip": "10.0.0.17",
+          "distinct_dsts": 1,
+          "pkts_sent": 2720,
+          "pct_of_total_pkts": 0.26
+        },
+        {
+          "rank": 10,
+          "src_ip": "0.0.0.0",
+          "distinct_dsts": 1,
+          "pkts_sent": 196,
+          "pct_of_total_pkts": 0.02
+        }
+      ],
+      "Q5": [],
+      "Q6": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707980,
+          "pkts_in_window": 2279
+        },
+        {
+          "rank": 2,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707805,
+          "pkts_in_window": 2279
+        },
+        {
+          "rank": 3,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707895,
+          "pkts_in_window": 2278
+        },
+        {
+          "rank": 4,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707855,
+          "pkts_in_window": 2277
+        },
+        {
+          "rank": 5,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707790,
+          "pkts_in_window": 2273
+        },
+        {
+          "rank": 6,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707775,
+          "pkts_in_window": 2271
+        },
+        {
+          "rank": 7,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707910,
+          "pkts_in_window": 2266
+        },
+        {
+          "rank": 8,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707785,
+          "pkts_in_window": 2264
+        },
+        {
+          "rank": 9,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707825,
+          "pkts_in_window": 2261
+        },
+        {
+          "rank": 10,
+          "src_ip": "10.0.0.100",
+          "window_start": 1775707835,
+          "pkts_in_window": 2260
+        }
+      ],
+      "Q7": [
+        {
+          "rank": 1,
+          "src_ip": "10.0.0.100",
+          "pkts_sent": 374113,
+          "distinct_dsts": 42,
+          "distinct_dports": 2222,
+          "pkts_per_dst": 8907.45,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 99.8,
+          "rate_cv": 0.11,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 2,
+          "src_ip": "143.54.4.182",
+          "pkts_sent": 4,
+          "distinct_dsts": 4,
+          "distinct_dports": 1,
+          "pkts_per_dst": 1.0,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.0,
+          "active_windows": 4,
+          "steady_sweep": false
+        },
+        {
+          "rank": 3,
+          "src_ip": "2804:1f20:704:3c0::4:182",
+          "pkts_sent": 3,
+          "distinct_dsts": 3,
+          "distinct_dports": 1,
+          "pkts_per_dst": 1.0,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.349,
+          "active_windows": 4,
+          "steady_sweep": false
+        },
+        {
+          "rank": 4,
+          "src_ip": "fe80::2de:fbff:fe57:a6c4",
+          "pkts_sent": 7,
+          "distinct_dsts": 2,
+          "distinct_dports": 1,
+          "pkts_per_dst": 3.5,
+          "dominant_proto": "ICMPv6",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.28,
+          "active_windows": 7,
+          "steady_sweep": false
+        },
+        {
+          "rank": 5,
+          "src_ip": "fe80::be24:11ff:fef5:9c4e",
+          "pkts_sent": 13,
+          "distinct_dsts": 2,
+          "distinct_dports": 2,
+          "pkts_per_dst": 6.5,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 61.5,
+          "rate_cv": 0.206,
+          "active_windows": 13,
+          "steady_sweep": false
+        },
+        {
+          "rank": 6,
+          "src_ip": "10.0.0.17",
+          "pkts_sent": 2720,
+          "distinct_dsts": 1,
+          "distinct_dports": 2,
+          "pkts_per_dst": 2720.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 98.9,
+          "rate_cv": 0.259,
+          "active_windows": 170,
+          "steady_sweep": false
+        },
+        {
+          "rank": 7,
+          "src_ip": "172.17.0.26",
+          "pkts_sent": 8304,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 8304.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.125,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 8,
+          "src_ip": "172.17.0.19",
+          "pkts_sent": 7174,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 7174.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.087,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 9,
+          "src_ip": "172.17.0.24",
+          "pkts_sent": 7012,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 7012.0,
+          "dominant_proto": "TCP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.132,
+          "active_windows": 181,
+          "steady_sweep": false
+        },
+        {
+          "rank": 10,
+          "src_ip": "0.0.0.0",
+          "pkts_sent": 196,
+          "distinct_dsts": 1,
+          "distinct_dports": 1,
+          "pkts_per_dst": 196.0,
+          "dominant_proto": "UDP",
+          "dominant_proto_pct": 100.0,
+          "rate_cv": 0.233,
+          "active_windows": 173,
+          "steady_sweep": false
+        }
+      ]
+    },
+    "context_chars": 6226
+  }
+}

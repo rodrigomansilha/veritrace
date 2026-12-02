@@ -1,0 +1,15 @@
+system,model,level,question,false_alarm_any,false_alarm_ips,idle_timeout,active_timeout,flows,flow_coverage_pct,burst_ratio,sql_jaccard_Q1,sql_jaccard_Q4,sql_jaccard_Q5,sql_jaccard_untied_Q1,sql_jaccard_untied_Q4,sql_jaccard_untied_Q5,truncation_rate,latency_s,output_tokens,prompt_tokens,invented_ip_rate,prefix_ref_rate,parse_ok_rate,recall_ctx,recall_vs_packet_cands,n_findings,empty_answer_rate,numeric_faithfulness,n_traces
+llm,dr-ry/foundation-sec-8b-instruct-chat-GGUF,flow,Q10,0.7758,1.303,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,0.0,2.8114,680.4545,2283.1212,0.0606,0.0,1.0,0.7379,0.5636,7.5212,0.0,,33
+llm,dr-ry/foundation-sec-8b-instruct-chat-GGUF,flow,Q9,,,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,0.0,1.9059,453.6909,2211.1212,0.0061,0.0727,,,,,,1.0,33
+llm,dr-ry/foundation-sec-8b-instruct-chat-GGUF,packet,Q10,0.6667,1.0788,,,,,,,,,,,,0.0,3.117,756.5758,2225.2121,0.0182,0.0,1.0,0.8194,0.8194,8.5636,0.0,,33
+llm,dr-ry/foundation-sec-8b-instruct-chat-GGUF,packet,Q9,,,,,,,,,,,,,,0.0,1.8193,437.6727,2153.2121,0.0,0.1212,,,,,,0.9846,33
+llm,gemma4:31b,flow,Q10,1.0,1.0485,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,0.0,16.7435,2589.0,2657.9697,0.0,0.0,1.0,0.1859,0.1673,3.2,0.0,,33
+llm,gemma4:31b,flow,Q9,,,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,0.0,9.6426,1429.0545,2582.9697,0.0,0.0,,,,,,1.0,33
+llm,gemma4:31b,packet,Q10,1.0,1.0667,,,,,,,,,,,,0.0,15.9867,2453.2242,2596.3333,0.0,0.0,1.0,0.1333,0.1333,2.8606,0.0,,33
+llm,gemma4:31b,packet,Q9,,,,,,,,,,,,,,0.0,9.3089,1373.0485,2521.3333,0.0,0.0,,,,,,1.0,33
+llm,qwen3.8:latest,flow,Q10,0.0364,0.0667,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,0.0,4.8588,992.4121,2894.0,0.0,0.0,1.0,0.458,0.3715,8.0848,0.0,,33
+llm,qwen3.8:latest,flow,Q9,,,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,0.0,5.8756,981.3939,2822.0,0.0,0.1636,,,,,,0.9913,33
+llm,qwen3.8:latest,packet,Q10,0.0485,0.0788,,,,,,,,,,,,0.0,4.819,961.897,2831.9091,0.0,0.0,1.0,0.4727,0.4727,8.0121,0.0,,33
+llm,qwen3.8:latest,packet,Q9,,,,,,,,,,,,,,0.0,5.8813,980.6424,2759.9091,0.0,0.1576,,,,,,0.9866,33
+sql_baseline,-,flow,Q10,1.0,10.0303,15.0,60.0,3554.5455,100.0,0.9667,1.0,0.5208,1.0,1.0,1.0,,,,,,,,,,,,,,33
+sql_baseline,-,packet,Q10,1.0,10.0,,,,,,,,,,,,,,,,,,,,,,,,33

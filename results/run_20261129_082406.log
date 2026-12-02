@@ -1,0 +1,143 @@
+[08:24:07] [202201131400] stages ['parse', 'flows', 'sql', 'llm', 'eval']
+[08:24:07] Already complete: 21 chunks, 100,928,862 rows. Use FORCE=1 to re-parse.
+[08:24:07] [202201131400] loading chunks into DuckDB ...
+[08:24:11] [202201131400] packets: 100,928,862
+[08:24:11] [202201131400] NFStream {'decode_tunnels': False, 'bpf_filter': None, 'idle_timeout': 120, 'active_timeout': 1800, 'accounting_mode': 1, 'n_dissections': 0, 'statistical_analysis': True, 'splt_analysis': 0, 'n_meters': 0, 'snapshot_length': 65535} ...
+[08:25:27] [202201131400]   1,000,000 flows (13,206/s)
+[08:25:38] [202201131400]   2,000,000 flows (22,907/s)
+[08:25:50] [202201131400]   3,000,000 flows (30,339/s)
+[08:26:01] [202201131400]   4,000,000 flows (36,183/s)
+[08:26:13] [202201131400]   5,000,000 flows (40,849/s)
+[08:26:25] [202201131400]   6,000,000 flows (44,639/s)
+[08:26:59] [202201131400]   7,000,000 flows (41,553/s)
+[08:27:11] [202201131400]   8,000,000 flows (44,426/s)
+[08:27:23] [202201131400]   9,000,000 flows (46,950/s)
+[08:27:34] [202201131400]   10,000,000 flows (49,158/s)
+[08:27:46] [202201131400]   11,000,000 flows (51,149/s)
+[08:27:58] [202201131400]   12,000,000 flows (52,911/s)
+[08:28:17] [202201131400] flow packet coverage 97.48%
+[08:28:17] [202201131400] WARNING coverage below 99.0% — see flow_coverage_by_proto.csv
+ ip_version  proto_num     pkts  flow_pkts  coverage_pct
+          4          6 64192274 64192013.0        100.00
+          4         17 27823340 27573741.0         99.10
+          4         47  4429836  4429836.0        100.00
+          6          6  2497481   581180.0         23.27
+          4          1  1511924  1509531.0         99.84
+          6         17   329509        0.0          0.00
+          4         50   100673   100673.0        100.00
+          6         58    43365     1108.0          2.56
+          6        103      371        0.0          0.00
+          4         41       82        0.0          0.00
+          4          3        2        2.0        100.00
+          4          9        1        1.0        100.00
+[08:28:19] [202201131400] packet Q1 1.8s
+[08:28:19] [202201131400] packet Q2 0.3s
+[08:28:20] [202201131400] packet Q3 0.6s
+[08:28:27] [202201131400] packet Q4 6.7s
+[08:28:32] [202201131400] packet Q5 5.4s
+[08:28:35] [202201131400] packet Q6 2.5s
+[08:28:38] [202201131400] flow Q1 0.5s
+[08:28:38] [202201131400] flow Q2 0.1s
+[08:28:38] [202201131400] flow Q3 0.2s
+[08:28:40] [202201131400] flow Q4 2.2s
+[08:28:42] [202201131400] flow Q5 1.9s
+[08:28:51] [202201131400] flow Q6 9.5s
+[08:29:08] [202201131400] facts + contexts written
+[08:29:21] [202201131400] qwen3.8:latest packet Q9 seed=0 13.0s done=stop out=1343 
+[08:29:27] [202201131400] qwen3.8:latest packet Q9 seed=1 6.7s done=stop out=1229 
+[08:29:36] [202201131400] qwen3.8:latest packet Q9 seed=2 8.3s done=stop out=1587 
+[08:29:43] [202201131400] qwen3.8:latest packet Q9 seed=3 7.6s done=stop out=1312 
+[08:29:51] [202201131400] qwen3.8:latest packet Q9 seed=4 7.9s done=stop out=1315 
+[08:29:58] [202201131400] qwen3.8:latest packet Q10 seed=0 7.0s done=stop out=1592 
+[08:30:05] [202201131400] qwen3.8:latest packet Q10 seed=1 6.7s done=stop out=1584 
+[08:30:18] [202201131400] qwen3.8:latest packet Q10 seed=2 13.5s done=stop out=3159 
+[08:30:28] [202201131400] qwen3.8:latest packet Q10 seed=3 9.5s done=stop out=2130 
+[08:30:35] [202201131400] qwen3.8:latest packet Q10 seed=4 7.0s done=stop out=1665 
+[08:30:42] [202201131400] qwen3.8:latest flow Q9 seed=0 6.8s done=stop out=960 
+[08:30:48] [202201131400] qwen3.8:latest flow Q9 seed=1 6.4s done=stop out=1077 
+[08:30:54] [202201131400] qwen3.8:latest flow Q9 seed=2 6.1s done=stop out=1056 
+[08:31:03] [202201131400] qwen3.8:latest flow Q9 seed=3 8.7s done=stop out=1572 
+[08:31:09] [202201131400] qwen3.8:latest flow Q9 seed=4 5.6s done=stop out=955 
+[08:31:17] [202201131400] qwen3.8:latest flow Q10 seed=0 8.6s done=stop out=1936 
+[08:31:26] [202201131400] qwen3.8:latest flow Q10 seed=1 8.5s done=stop out=1956 
+[08:31:33] [202201131400] qwen3.8:latest flow Q10 seed=2 7.3s done=stop out=1726 
+[08:31:44] [202201131400] qwen3.8:latest flow Q10 seed=3 10.9s done=stop out=2608 
+[08:31:52] [202201131400] qwen3.8:latest flow Q10 seed=4 7.7s done=stop out=1809 
+[08:31:52] [202201131400] eval written
+[08:31:52] [202308031400] stages ['parse', 'flows', 'sql', 'llm', 'eval']
+[08:31:52] Already complete: 12 chunks, 56,345,423 rows. Use FORCE=1 to re-parse.
+[08:31:52] [202308031400] loading chunks into DuckDB ...
+[08:32:19] [202308031400] packets: 56,345,423
+[08:32:19] [202308031400] NFStream {'decode_tunnels': False, 'bpf_filter': None, 'idle_timeout': 120, 'active_timeout': 1800, 'accounting_mode': 1, 'n_dissections': 0, 'statistical_analysis': True, 'splt_analysis': 0, 'n_meters': 0, 'snapshot_length': 65535} ...
+[08:36:48] [202308031400]   1,000,000 flows (3,706/s)
+[08:37:40] [202308031400]   2,000,000 flows (6,223/s)
+[08:38:08] [202308031400]   3,000,000 flows (8,589/s)
+[08:38:36] [202308031400]   4,000,000 flows (10,607/s)
+[08:39:04] [202308031400]   5,000,000 flows (12,343/s)
+[08:39:31] [202308031400]   6,000,000 flows (13,860/s)
+[08:39:59] [202308031400]   7,000,000 flows (15,196/s)
+[08:40:27] [202308031400]   8,000,000 flows (16,379/s)
+[08:40:55] [202308031400]   9,000,000 flows (17,438/s)
+[08:41:22] [202308031400]   10,000,000 flows (18,388/s)
+[08:41:50] [202308031400]   11,000,000 flows (19,244/s)
+[08:42:18] [202308031400]   12,000,000 flows (20,021/s)
+[08:42:46] [202308031400]   13,000,000 flows (20,727/s)
+[08:43:14] [202308031400]   14,000,000 flows (21,369/s)
+[08:43:42] [202308031400]   15,000,000 flows (21,959/s)
+[08:44:10] [202308031400]   16,000,000 flows (22,501/s)
+[08:44:38] [202308031400]   17,000,000 flows (22,990/s)
+[08:45:06] [202308031400]   18,000,000 flows (23,451/s)
+[08:45:34] [202308031400]   19,000,000 flows (23,878/s)
+[08:46:03] [202308031400]   20,000,000 flows (24,248/s)
+[08:46:32] [202308031400]   21,000,000 flows (24,620/s)
+[08:46:59] [202308031400] flow packet coverage 98.95%
+[08:46:59] [202308031400] WARNING coverage below 99.0% — see flow_coverage_by_proto.csv
+ ip_version  proto_num     pkts  flow_pkts  coverage_pct
+          4          6 22310954 22310951.0        100.00
+          4          1 19794669 19792951.0         99.99
+          4         17  9976998  9960778.0         99.84
+          4         47  3182079  3182079.0        100.00
+          6          6   654915   320707.0         48.97
+          4         50   186381   186381.0        100.00
+          6         17   128159      601.0          0.47
+          6         58   111267       76.0          0.07
+          4          3        1        1.0        100.00
+[08:47:00] [202308031400] packet Q1 1.5s
+[08:47:01] [202308031400] packet Q2 0.1s
+[08:47:01] [202308031400] packet Q3 0.2s
+[08:47:07] [202308031400] packet Q4 6.2s
+[08:47:11] [202308031400] packet Q5 4.1s
+[08:47:13] [202308031400] packet Q6 1.7s
+[08:47:19] [202308031400] flow Q1 1.0s
+[08:47:19] [202308031400] flow Q2 0.1s
+[08:47:19] [202308031400] flow Q3 0.2s
+[08:47:23] [202308031400] flow Q4 4.1s
+[08:47:25] [202308031400] flow Q5 1.2s
+[08:47:40] [202308031400] flow Q6 15.8s
+[08:48:11] [202308031400] facts + contexts written
+[08:48:28] [202308031400] qwen3.8:latest packet Q9 seed=0 17.5s done=stop out=1320 
+[08:48:34] [202308031400] qwen3.8:latest packet Q9 seed=1 6.2s done=stop out=1068 
+[08:48:41] [202308031400] qwen3.8:latest packet Q9 seed=2 7.2s done=stop out=1267 
+[08:48:48] [202308031400] qwen3.8:latest packet Q9 seed=3 6.5s done=stop out=1173 
+[08:48:55] [202308031400] qwen3.8:latest packet Q9 seed=4 6.6s done=stop out=1119 
+[08:49:01] [202308031400] qwen3.8:latest packet Q10 seed=0 6.5s done=stop out=1407 
+[08:49:07] [202308031400] qwen3.8:latest packet Q10 seed=1 6.2s done=stop out=1450 
+[08:49:14] [202308031400] qwen3.8:latest packet Q10 seed=2 6.4s done=stop out=1470 
+[08:49:20] [202308031400] qwen3.8:latest packet Q10 seed=3 6.3s done=stop out=1444 
+[08:49:26] [202308031400] qwen3.8:latest packet Q10 seed=4 6.3s done=stop out=1462 
+[08:49:34] [202308031400] qwen3.8:latest flow Q9 seed=0 7.6s done=stop out=1141 
+[08:49:40] [202308031400] qwen3.8:latest flow Q9 seed=1 6.0s done=stop out=1054 
+[08:49:46] [202308031400] qwen3.8:latest flow Q9 seed=2 5.9s done=stop out=1108 
+[08:49:52] [202308031400] qwen3.8:latest flow Q9 seed=3 6.0s done=stop out=1075 
+[08:49:58] [202308031400] qwen3.8:latest flow Q9 seed=4 5.7s done=stop out=985 
+[08:50:05] [202308031400] qwen3.8:latest flow Q10 seed=0 7.4s done=stop out=1604 
+[08:50:11] [202308031400] qwen3.8:latest flow Q10 seed=1 6.3s done=stop out=1473 
+[08:50:18] [202308031400] qwen3.8:latest flow Q10 seed=2 6.7s done=stop out=1557 
+[08:50:25] [202308031400] qwen3.8:latest flow Q10 seed=3 6.9s done=stop out=1564 
+[08:50:32] [202308031400] qwen3.8:latest flow Q10 seed=4 7.0s done=stop out=1607 
+[08:50:32] [202308031400] eval written
+[08:50:32] [202411191400] stages ['parse', 'flows', 'sql', 'llm', 'eval']
+[08:50:32] Already complete: 67 chunks, 329,975,919 rows. Use FORCE=1 to re-parse.
+[08:50:32] [202411191400] loading chunks into DuckDB ...
+[08:52:53] [202411191400] packets: 329,975,919
+[08:52:53] [202411191400] NFStream {'decode_tunnels': False, 'bpf_filter': None, 'idle_timeout': 120, 'active_timeout': 1800, 'accounting_mode': 1, 'n_dissections': 0, 'statistical_analysis': True, 'splt_analysis': 0, 'n_meters': 0, 'snapshot_length': 65535} ...

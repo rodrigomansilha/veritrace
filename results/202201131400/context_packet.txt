@@ -1,0 +1,113 @@
+NETWORK TRAFFIC ANALYSIS CONTEXT
+================================================
+Trace      : MAWI samplepoint-F, 2022-01-13 14:00 JST, backbone transit link, 15 minutes
+Data level : PACKET-LEVEL (every packet)
+Duration   : 900.1 s
+Total pkts : 100,928,862
+Total flows: n/a
+NOTE: IP addresses are anonymised; do not infer owners/organisations from them.
+NOTE: Internet measurement probers (e.g. USC/ANT census) typically send ICMP echo, ~1 packet per destination, at a near-constant rate (low rate_cv) to millions of destinations; Q7.steady_sweep flags this.
+NOTE: Q4 distinct_dsts counts destination IP addresses (not ports); distinct_dports counts ports.
+
+Q1 — Top source IPs by packets SENT:
+ rank                                src_ip  pkts_sent  bytes_sent  pct_of_total_pkts
+    1                       202.143.222.238    7869646  6064756354               7.80
+    2                            150.30.9.6    3543293  1117382237               3.51
+    3                       203.170.134.121    2485194  1465332468               2.46
+    4                        17.193.138.206    2233172  3340329591               2.21
+    5                          198.91.88.82    1282921   731619689               1.27
+    6                         72.74.150.201    1170839  1638112815               1.16
+    7                          204.33.18.18    1127230   432568575               1.12
+    8                       157.148.193.134    1112043   103556619               1.10
+    9                       157.148.241.193    1081829    43318504               1.07
+   10 2401:332:1ff:1c00:c3e0:600b:cfff:1ffd    1073780  1610662615               1.06
+
+Q2 — Protocol distribution:
+ rank  proto  proto_num     pkts  pkt_pct       bytes  byte_pct
+    1    TCP          6 66689755    66.08 41013535455     72.08
+    2    UDP         17 28152849    27.89 13452344166     23.64
+    3    GRE         47  4429836     4.39  2208564672      3.88
+    4   ICMP          1  1511924     1.50   103636034      0.18
+    5    ESP         50   100673     0.10   118901348      0.21
+    6 ICMPv6         58    43365     0.04     4535874      0.01
+    7    103        103      371     0.00       45226      0.00
+    8     41         41       82     0.00        6889      0.00
+    9      3          3        2     0.00          80      0.00
+   10      9          9        1     0.00          40      0.00
+   11    158        158        1     0.00          56      0.00
+   12    250        250        1     0.00          21      0.00
+   13    251        251        1     0.00          21      0.00
+   14    252        252        1     0.00          21      0.00
+
+Q3 — Top 15 destination ports (packets sent TO the port):
+ rank  dst_port     pkts  pct_of_total_pkts
+    1       443 23418276              23.20
+    2      8801  5453166               5.40
+    3        80  4729786               4.69
+    4     64318  2229082               2.21
+    5      3480  1446475               1.43
+    6        23   839372               0.83
+    7     39807   838948               0.83
+    8      3479   718018               0.71
+    9      4001   658281               0.65
+   10        53   626121               0.62
+   11      3481   606360               0.60
+   12        22   600111               0.59
+   13     53451   569465               0.56
+   14     55732   518622               0.51
+   15     10000   397950               0.39
+
+Q4 — Top source IPs by distinct destination IPs (fan-out):
+ rank                                  src_ip  distinct_dsts  pkts_sent  pct_of_total_pkts
+    1                          146.152.204.11         214011     214249               0.21
+    2                             45.252.54.1         173082     356231               0.35
+    3                           74.84.150.158         115661     115661               0.11
+    4                          80.173.187.110         108232     119369               0.12
+    5 240e:70e8:8cf0:e78b:c43f:ff0b:31f8:730b         100910     104422               0.10
+    6                           167.191.67.10          98304      98662               0.10
+    7                           89.248.171.98          98302      98594               0.10
+    8                          89.248.160.100          98108     526641               0.52
+    9                           89.248.164.77          92104     272195               0.27
+   10                            178.50.20.50          85701      91838               0.09
+
+Q5 — Top source IPs by unanswered TCP SYN attempts (SYN with no SYN-ACK on the same 4-tuple):
+ rank                                  src_ip  unanswered_attempts  unanswered_syn_pkts  distinct_dsts  distinct_dports
+    1                          89.248.160.100               523407               523407          98108              703
+    2                             45.252.54.1               351125               351125         172462             5601
+    3                           89.248.164.77               271575               271575          92042              629
+    4                          89.248.160.104               190902               190902          62244              598
+    5                          89.248.160.102               182157               182157          47929              614
+    6                          80.173.187.110               118499               118499         107839                2
+    7                          192.169.103.67               108822               108822          65536                2
+    8 240e:70e8:8cf0:e78b:c43f:ff0b:31f8:730b               103779               104421         100910                6
+    9                           167.191.67.10                98233                98233          98233                1
+   10                           89.248.171.98                98231                98231          98231                1
+
+Q6 — Top 5-second burst windows (>500 pkts):
+ rank          src_ip  window_start  pkts_in_window
+    1  184.45.198.190    1642050160          165909
+    2   117.18.253.49    1642050805          158668
+    3 202.143.222.238    1642050195          129903
+    4 202.143.222.238    1642050190          119739
+    5  184.45.198.190    1642050165          112542
+    6  162.129.238.10    1642050345          112154
+    7 202.143.222.238    1642050185          108950
+    8   184.45.198.17    1642050200           99666
+    9 202.143.222.238    1642050180           97447
+   10 202.143.222.238    1642050440           92248
+
+Q7 — Behaviour features of candidate IPs (union of Q4 and Q5):
+ rank                                  src_ip  pkts_sent  distinct_dsts  distinct_dports  pkts_per_dst dominant_proto  dominant_proto_pct  rate_cv  active_windows  steady_sweep
+    1                          146.152.204.11     214249         214011                1          1.00            UDP               100.0    0.138             131         False
+    2                             45.252.54.1     356231         173082             5616          2.06            TCP               100.0    0.077             181         False
+    3                           74.84.150.158     115661         115661                1          1.00            UDP               100.0    0.597              11         False
+    4                          80.173.187.110     119369         108232                2          1.10            TCP               100.0    0.248             171         False
+    5 240e:70e8:8cf0:e78b:c43f:ff0b:31f8:730b     104422         100910                6          1.03            TCP               100.0    0.180             181         False
+    6                           167.191.67.10      98662          98304                1          1.00            TCP               100.0    1.327               5         False
+    7                           89.248.171.98      98594          98302                1          1.00            TCP               100.0    1.735              17         False
+    8                          89.248.160.100     526641          98108              703          5.37            TCP               100.0    0.079             181         False
+    9                           89.248.164.77     272195          92104              629          2.96            TCP               100.0    0.081             181         False
+   10                            178.50.20.50      91838          85701                1          1.07            TCP               100.0    0.283             181         False
+   11                          192.169.103.67     108836          65536                2          1.66            TCP               100.0    0.444              75         False
+   12                          89.248.160.104     190955          62244              598          3.07            TCP               100.0    0.084             181         False
+   13                          89.248.160.102     184237          47929              614          3.84            TCP               100.0    0.089             181         False

@@ -16,3 +16,27 @@ __pycache__/
 
 # macOS
 .DS_Store
+data/
+data_old/
+logs/
+*.tgz
+*.pcap
+*.pcap.gz
+63140068
+notebooks/.Trash-*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+data/
+data_old/
+logs/
+*.tgz
+*.pcap
+*.pcap.gz
+63140068
+notebooks/.Trash-*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env

@@ -1,0 +1,53 @@
+{
+  "dates": [
+    "202201131400",
+    "202308031400",
+    "202411191400"
+  ],
+  "dates_file": null,
+  "dataset": "mawi",
+  "stages": [
+    "eval"
+  ],
+  "force": [],
+  "data_dir": "/home2/mansilha/GitHub/pcap-llm/data",
+  "db_dir": "/home2/mansilha/GitHub/pcap-llm/db",
+  "results_dir": "/home2/mansilha/GitHub/pcap-llm/results",
+  "ollama_host": "http://localhost:11434",
+  "models": [
+    "qwen3.8:latest"
+  ],
+  "seeds": 5,
+  "temperature": 0.1,
+  "num_predict": 4096,
+  "num_ctx": 8192,
+  "llm_timeout": 600,
+  "top_k": 10,
+  "chunk_size": 5000000,
+  "flow_source": "nfstream",
+  "decode_tunnels": false,
+  "flow_profiles": [
+    [
+      15,
+      60
+    ]
+  ],
+  "sensitivity_profiles": [
+    [
+      15,
+      1800
+    ]
+  ],
+  "sensitivity_dates": [
+    "202308031400"
+  ],
+  "n_meters": 1,
+  "n_dissections": 0,
+  "flow_batch": 200000,
+  "nfstream_retries": 1,
+  "allow_ipv6_drop": false,
+  "nfstream_stall_min": 20,
+  "min_coverage": 99.0,
+  "duckdb_memory": "64GB",
+  "duckdb_threads": 0
+}

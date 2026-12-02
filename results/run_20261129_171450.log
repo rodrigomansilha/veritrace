@@ -1,0 +1,4 @@
+  File "/home2/mansilha/GitHub/pcap-llm/scripts/run_pipeline.py", line 407
+    signal.signal(signal.SIGUSR1, old_handler)
+                                              ^
+IndentationError: unindent does not match any outer indentation level

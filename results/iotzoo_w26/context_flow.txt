@@ -1,0 +1,92 @@
+NETWORK TRAFFIC ANALYSIS CONTEXT
+================================================
+Trace      : IoT testbed (emulated IoT devices on a Docker bridge network: urban, industrial, e-health, smart farming), capture window iotzoo_w26, 15 minutes
+Data level : FLOW-LEVEL (bidirectional flow records; per-packet timing/flags not available)
+Duration   : 900.0 s
+Total pkts : 1,041,534  (flow coverage 100.0% of captured packets)
+Total flows: 3,689  (NFStream, inactive timeout 15 s, active timeout 60 s)
+NOTE: Internet measurement probers (e.g. USC/ANT census) typically send ICMP echo, ~1 packet per destination, at a near-constant rate (low rate_cv) to millions of destinations; Q7.steady_sweep flags this.
+NOTE: Q4 distinct_dsts counts destination IP addresses (not ports); distinct_dports counts ports.
+
+Q1 — Top source IPs by packets SENT:
+ rank      src_ip  pkts_sent  bytes_sent  pct_of_total_pkts
+    1  10.0.0.100     363182    18983602              34.87
+    2   10.0.0.21     291634   404954630              28.00
+    3  10.0.0.254     209811    83054484              20.14
+    4 172.17.0.43      14562    11966800               1.40
+    5 172.17.0.31      11898     3932608               1.14
+    6 172.17.0.32      10570     3582820               1.01
+    7 172.17.0.20       9178     2935890               0.88
+    8 172.17.0.21       7882     2534868               0.76
+    9 172.17.0.27       7806     2486632               0.75
+   10 172.17.0.25       7798     2468284               0.75
+
+Q2 — Protocol distribution:
+ rank  proto  proto_num   pkts  pkt_pct     bytes  byte_pct
+    1    TCP          6 748171    71.83 163544170     28.76
+    2    UDP         17 291923    28.03 405030508     71.22
+    3   ICMP          1   1220     0.12    102480      0.02
+    4 ICMPv6         58    118     0.01      6832      0.00
+    5     89         89    102     0.01      8160      0.00
+
+Q3 — Top 15 destination ports (packets sent TO the port):
+ rank  dst_port   pkts  pct_of_total_pkts
+    1      1883 385367              37.00
+    2      8000 291160              27.95
+    3     46943  29715               2.85
+    4     45385  26385               2.53
+    5     52253  25745               2.47
+    6     43271  22910               2.20
+    7     37225  19695               1.89
+    8     57627  19492               1.87
+    9     48205  19465               1.87
+   10     42957  19460               1.87
+   11     54617  18490               1.78
+   12     50573  18015               1.73
+   13     43473  16230               1.56
+   14     48847  16230               1.56
+   15     35547  16155               1.55
+
+Q4 — Top source IPs by distinct destination IPs (fan-out):
+ rank                    src_ip  distinct_dsts  pkts_sent  pct_of_total_pkts
+    1                10.0.0.100             42     363182              34.87
+    2  2804:1f20:704:3c0::4:182              4          4               0.00
+    3              143.54.4.182              4          4               0.00
+    4 fe80::be24:11ff:fef5:9c4e              3         14               0.00
+    5  fe80::2de:fbff:fe57:a6c4              2          7               0.00
+    6               172.17.0.23              1       7372               0.71
+    7               172.17.0.28              1       6498               0.62
+    8               172.17.0.33              1       4056               0.39
+    9                 10.0.0.11              1         30               0.00
+   10                  10.0.0.5              1       2658               0.26
+
+Q5 — Top source IPs by unanswered TCP SYN attempts (SYN with no SYN-ACK on the same 4-tuple):
+Empty DataFrame
+Columns: [rank, src_ip, unanswered_attempts, unanswered_syn_pkts, distinct_dsts, distinct_dports]
+Index: []
+
+Q6 — Top 5-second burst windows (>500 pkts) [approximate: flow packets spread uniformly over flow lifetime]:
+ rank     src_ip  window_start  pkts_in_window
+    1 10.0.0.100    1775707375            2194
+    2 10.0.0.100    1775706600            2194
+    3 10.0.0.100    1775706545            2189
+    4 10.0.0.100    1775706505            2187
+    5 10.0.0.100    1775706515            2186
+    6 10.0.0.100    1775707345            2181
+    7 10.0.0.100    1775706605            2177
+    8 10.0.0.100    1775706525            2175
+    9 10.0.0.100    1775706575            2173
+   10 10.0.0.100    1775706590            2173
+
+Q7 — Behaviour features of candidate IPs (union of Q4 and Q5):
+ rank                    src_ip  pkts_sent  distinct_dsts  distinct_dports  pkts_per_dst dominant_proto  dominant_proto_pct  rate_cv  active_windows  steady_sweep
+    1                10.0.0.100     363182             42             2217       8647.19            TCP                99.8    0.105             181         False
+    2  2804:1f20:704:3c0::4:182          4              4                2          1.00            UDP                75.0    0.000               4         False
+    3              143.54.4.182          4              4                1          1.00            UDP               100.0    0.000               4         False
+    4 fe80::be24:11ff:fef5:9c4e         14              3                2          4.67            UDP                57.1    0.059              14         False
+    5  fe80::2de:fbff:fe57:a6c4          7              2                1          3.50         ICMPv6               100.0    0.084               7         False
+    6                 10.0.0.11         30              1                1         30.00           ICMP               100.0    0.000              15         False
+    7                  10.0.0.5       2658              1                2       2658.00            TCP                98.9    0.079             180         False
+    8               172.17.0.23       7372              1                1       7372.00            TCP               100.0    0.080             181         False
+    9               172.17.0.28       6498              1                1       6498.00            TCP               100.0    0.118             181         False
+   10               172.17.0.33       4056              1                1       4056.00            TCP               100.0    0.234             180         False

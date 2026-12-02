@@ -1,0 +1,1232 @@
+{
+  "trace": "202201131400",
+  "pipeline_version": "2.0",
+  "mawilab_rows": 304,
+  "flow_levels": {
+    "flow": {
+      "idle_timeout": 15,
+      "active_timeout": 60,
+      "flows": 14818323,
+      "coverage_pct": 99.75,
+      "sql_jaccard": {
+        "Q1": {
+          "shared": 10,
+          "jaccard": 1.0
+        },
+        "Q4": {
+          "shared": 10,
+          "jaccard": 1.0
+        },
+        "Q5": {
+          "shared": 9,
+          "jaccard": 0.818
+        }
+      },
+      "sql_jaccard_untied": {
+        "Q1": {
+          "shared": 9,
+          "jaccard": 1.0
+        },
+        "Q4": {
+          "shared": 9,
+          "jaccard": 1.0
+        },
+        "Q5": {
+          "shared": 8,
+          "jaccard": 0.8
+        }
+      },
+      "burst_max_ratio_flow_over_packet": 1.072
+    }
+  },
+  "baseline_sql": {
+    "packet": {
+      "mawilab_src": {
+        "tp": 4,
+        "n_pred": 13,
+        "n_gt": 160,
+        "precision": 0.3077,
+        "recall": 0.025,
+        "f1": 0.0462
+      },
+      "mawilab_any": {
+        "tp": 4,
+        "n_pred": 13,
+        "n_gt": 298,
+        "precision": 0.3077,
+        "recall": 0.0134,
+        "f1": 0.0257
+      },
+      "n_flagged": 13
+    },
+    "flow": {
+      "mawilab_src": {
+        "tp": 4,
+        "n_pred": 14,
+        "n_gt": 160,
+        "precision": 0.2857,
+        "recall": 0.025,
+        "f1": 0.046
+      },
+      "mawilab_any": {
+        "tp": 4,
+        "n_pred": 14,
+        "n_gt": 298,
+        "precision": 0.2857,
+        "recall": 0.0134,
+        "f1": 0.0256
+      },
+      "n_flagged": 14
+    }
+  },
+  "llm_summary": [
+    {
+      "trace": "202201131400",
+      "model": "FenkoHQ/Foundation-Sec-8B:latest",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 42.581,
+        "sd": 0.0505,
+        "ci95": 0.0443,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 4096,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2961,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.6,
+        "sd": 0.5477,
+        "ci95": 0.4801,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.3846,
+        "sd": 0.5274,
+        "ci95": 0.4623,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.3846,
+        "sd": 0.5274,
+        "ci95": 0.4623,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 8.8,
+        "sd": 10.9636,
+        "ci95": 9.61,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.1338,
+        "sd": 0.1855,
+        "ci95": 0.1626,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.0175,
+        "sd": 0.0256,
+        "ci95": 0.0224,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0309,
+        "sd": 0.0447,
+        "ci95": 0.0392,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.1422,
+        "sd": 0.1994,
+        "ci95": 0.1748,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0101,
+        "sd": 0.015,
+        "ci95": 0.0132,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.0188,
+        "sd": 0.0278,
+        "ci95": 0.0244,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.1,
+        "sd": 0.1414,
+        "ci95": 0.196,
+        "n": 2
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "FenkoHQ/Foundation-Sec-8B:latest",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 44.1975,
+        "sd": 3.8376,
+        "ci95": 3.3638,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 4096,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2889,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.4,
+        "sd": 0.5477,
+        "ci95": 0.4801,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 2
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "flow",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 2.8875,
+        "sd": 0.2557,
+        "ci95": 0.2242,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 658.2,
+        "sd": 61.4467,
+        "ci95": 53.8604,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 3079,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.6,
+        "sd": 0.0815,
+        "ci95": 0.0714,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.6308,
+        "sd": 0.0643,
+        "ci95": 0.0564,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 8.8,
+        "sd": 0.8367,
+        "ci95": 0.7334,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.1617,
+        "sd": 0.0692,
+        "ci95": 0.0607,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.0088,
+        "sd": 0.0034,
+        "ci95": 0.003,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0166,
+        "sd": 0.0065,
+        "ci95": 0.0057,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.1617,
+        "sd": 0.0692,
+        "ci95": 0.0607,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0047,
+        "sd": 0.0018,
+        "ci95": 0.0016,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.0091,
+        "sd": 0.0036,
+        "ci95": 0.0031,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.8,
+        "sd": 0.2739,
+        "ci95": 0.24,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "flow",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 2.1446,
+        "sd": 0.2463,
+        "ci95": 0.2159,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 480,
+        "sd": 42.6204,
+        "ci95": 37.3584,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 3007,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 3.4808,
+        "sd": 0.1288,
+        "ci95": 0.1129,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 802.2,
+        "sd": 32.2754,
+        "ci95": 28.2906,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2975,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 0.7384,
+        "sd": 0.0421,
+        "ci95": 0.0369,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 0.7384,
+        "sd": 0.0421,
+        "ci95": 0.0369,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 10,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.16,
+        "sd": 0.0548,
+        "ci95": 0.048,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.01,
+        "sd": 0.0034,
+        "ci95": 0.003,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0188,
+        "sd": 0.0064,
+        "ci95": 0.0056,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.16,
+        "sd": 0.0548,
+        "ci95": 0.048,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0054,
+        "sd": 0.0018,
+        "ci95": 0.0016,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.0104,
+        "sd": 0.0036,
+        "ci95": 0.0031,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.7,
+        "sd": 0.2739,
+        "ci95": 0.24,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "dr-ry/foundation-sec-8b-instruct-chat-GGUF",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 2.1918,
+        "sd": 1.3451,
+        "ci95": 1.179,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 404.4,
+        "sd": 86.0453,
+        "ci95": 75.4221,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 2903,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 0.5,
+        "sd": 0.7071,
+        "ci95": 0.98,
+        "n": 2
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "gemma4:31b",
+      "level": "flow",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 29.8019,
+        "sd": 3.7308,
+        "ci95": 3.2702,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 5502.6,
+        "sd": 688.6641,
+        "ci95": 603.6407,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 3955,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 18.2,
+        "sd": 1.7889,
+        "ci95": 1.568,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.2772,
+        "sd": 0.0313,
+        "ci95": 0.0275,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.0312,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0561,
+        "sd": 0.0005,
+        "ci95": 0.0005,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.2772,
+        "sd": 0.0313,
+        "ci95": 0.0275,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0168,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.0316,
+        "sd": 0.0002,
+        "ci95": 0.0002,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.8,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "gemma4:31b",
+      "level": "flow",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 9.6978,
+        "sd": 3.0606,
+        "ci95": 2.6827,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 1372.4,
+        "sd": 177.4015,
+        "ci95": 155.4993,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 3880,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "gemma4:31b",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 28.1782,
+        "sd": 4.5651,
+        "ci95": 4.0015,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 5223.6,
+        "sd": 876.1754,
+        "ci95": 768.0016,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 3824,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 16.8,
+        "sd": 1.0954,
+        "ci95": 0.9602,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.2986,
+        "sd": 0.019,
+        "ci95": 0.0167,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.0312,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0566,
+        "sd": 0.0003,
+        "ci95": 0.0003,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.2986,
+        "sd": 0.019,
+        "ci95": 0.0167,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0168,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.0317,
+        "sd": 0.0001,
+        "ci95": 0.0001,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.8,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "gemma4:31b",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 8.4365,
+        "sd": 2.2277,
+        "ci95": 1.9526,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 1194.8,
+        "sd": 27.7795,
+        "ci95": 24.3498,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 3749,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "qwen3.8:latest",
+      "level": "flow",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 11.5465,
+        "sd": 3.3471,
+        "ci95": 2.9339,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 2507.8,
+        "sd": 798.1715,
+        "ci95": 699.6281,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 4358,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 20.4,
+        "sd": 7.1274,
+        "ci95": 6.2475,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.3206,
+        "sd": 0.0421,
+        "ci95": 0.0369,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.0413,
+        "sd": 0.0157,
+        "ci95": 0.0138,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0724,
+        "sd": 0.0251,
+        "ci95": 0.022,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.3349,
+        "sd": 0.0468,
+        "ci95": 0.041,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0235,
+        "sd": 0.0101,
+        "ci95": 0.0089,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.0436,
+        "sd": 0.0179,
+        "ci95": 0.0156,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.8514,
+        "sd": 0.15,
+        "ci95": 0.1315,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "qwen3.8:latest",
+      "level": "flow",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 9.0175,
+        "sd": 4.067,
+        "ci95": 3.5649,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 1214.6,
+        "sd": 103.8571,
+        "ci95": 91.0348,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 4286,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.2,
+        "sd": 0.4472,
+        "ci95": 0.392,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "qwen3.8:latest",
+      "level": "packet",
+      "question": "Q10",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 8.7299,
+        "sd": 2.8779,
+        "ci95": 2.5226,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 2026,
+        "sd": 672.411,
+        "ci95": 589.3942,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 4215,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "parse_ok_rate": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_ctx": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "recall_vs_packet_cands": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "n_findings": {
+        "mean": 16.8,
+        "sd": 6.0992,
+        "ci95": 5.3462,
+        "n": 5
+      },
+      "mawilab_src_precision": {
+        "mean": 0.3068,
+        "sd": 0.0197,
+        "ci95": 0.0172,
+        "n": 5
+      },
+      "mawilab_src_recall": {
+        "mean": 0.0325,
+        "sd": 0.0136,
+        "ci95": 0.0119,
+        "n": 5
+      },
+      "mawilab_src_f1": {
+        "mean": 0.0582,
+        "sd": 0.0217,
+        "ci95": 0.019,
+        "n": 5
+      },
+      "mawilab_any_precision": {
+        "mean": 0.3143,
+        "sd": 0.0339,
+        "ci95": 0.0298,
+        "n": 5
+      },
+      "mawilab_any_recall": {
+        "mean": 0.0181,
+        "sd": 0.0088,
+        "ci95": 0.0077,
+        "n": 5
+      },
+      "mawilab_any_f1": {
+        "mean": 0.034,
+        "sd": 0.0156,
+        "ci95": 0.0136,
+        "n": 5
+      },
+      "class_acc_on_tp": {
+        "mean": 0.9,
+        "sd": 0.1414,
+        "ci95": 0.124,
+        "n": 5
+      }
+    },
+    {
+      "trace": "202201131400",
+      "model": "qwen3.8:latest",
+      "level": "packet",
+      "question": "Q9",
+      "runs": 5,
+      "errors": 0,
+      "truncation_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "latency_s": {
+        "mean": 8.6848,
+        "sd": 2.473,
+        "ci95": 2.1677,
+        "n": 5
+      },
+      "output_tokens": {
+        "mean": 1357.2,
+        "sd": 135.3411,
+        "ci95": 118.6317,
+        "n": 5
+      },
+      "prompt_tokens": {
+        "mean": 4143,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "invented_ip_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "prefix_ref_rate": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "ci95": 0.0,
+        "n": 5
+      },
+      "numeric_faithfulness": {
+        "mean": 0.9778,
+        "sd": 0.0497,
+        "ci95": 0.0436,
+        "n": 5
+      }
+    }
+  ],
+  "timings": {
+    "parse_wall_s": 0.091,
+    "duckdb_load_packets_s": 3.884,
+    "parse_cpu_s": 710.788,
+    "stage_parse_wall_s": 0.123,
+    "nfstream_s": 238.612,
+    "duckdb_load_flows_s": 7.867,
+    "stage_flows_wall_s": 793.968,
+    "sql_packet_Q1_s": 0.166,
+    "sql_packet_Q2_s": 0.029,
+    "sql_packet_Q3_s": 0.068,
+    "sql_packet_Q4_s": 0.648,
+    "sql_packet_Q5_s": 0.731,
+    "sql_packet_Q6_s": 0.219,
+    "sql_packet_Q7_s": 0.431,
+    "sql_flow_Q1_s": 0.078,
+    "sql_flow_Q2_s": 0.008,
+    "sql_flow_Q3_s": 0.026,
+    "sql_flow_Q4_s": 0.303,
+    "sql_flow_Q5_s": 0.278,
+    "sql_flow_Q6_s": 1.618,
+    "sql_flow_Q7_s": 3.176,
+    "stage_sql_wall_s": 8.102,
+    "stage_llm_wall_s": 197.516,
+    "stage_eval_wall_s": 0.042,
+    "nfstream_i15_a1800_s": 247.913,
+    "nfstream_i15_a60_s": 785.568
+  }
+}

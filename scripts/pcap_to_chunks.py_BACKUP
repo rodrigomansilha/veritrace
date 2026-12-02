@@ -1,0 +1,131 @@
+"""
+Step 1: Parse PCAP to Parquet chunks.
+Survives disconnection — run inside screen or with nohup.
+
+Usage:
+  python3 /workspace/scripts/pcap_to_chunks.py
+
+Environment:
+  DATA_DIR   — default /workspace/data
+  TRACE_DATE — default 202411191400
+  CHUNK_SIZE — default 5000000
+"""
+import dpkt, socket, time, os, glob
+import pyarrow as pa
+import pyarrow.parquet as pq
+
+DATA_DIR   = os.environ.get('DATA_DIR',   '/workspace/data')
+TRACE_DATE = os.environ.get('TRACE_DATE', '202411191400')
+CHUNK_SIZE = int(os.environ.get('CHUNK_SIZE', '5000000'))
+PCAP_FILE  = f'{DATA_DIR}/{TRACE_DATE}.pcap'
+
+print(f'[{time.strftime("%H:%M:%S")}] pcap_to_chunks starting')
+print(f'  DATA_DIR   : {DATA_DIR}')
+print(f'  TRACE_DATE : {TRACE_DATE}')
+print(f'  PCAP       : {PCAP_FILE} ({os.path.getsize(PCAP_FILE)/1e9:.1f} GB)')
+print(f'  CHUNK_SIZE : {CHUNK_SIZE:,}')
+
+# ── Check existing chunks ─────────────────────────────────────────
+existing = sorted(glob.glob(f'{DATA_DIR}/{TRACE_DATE}_chunk_*.parquet'))
+if existing:
+    sizes = [os.path.getsize(f)/1e6 for f in existing]
+    print(f'\nFound {len(existing)} existing chunks ({sum(sizes):.0f} MB total)')
+    print('Delete them manually to re-parse:')
+    print(f'  rm {DATA_DIR}/{TRACE_DATE}_chunk_*.parquet')
+    print('Exiting.')
+    exit(0)
+
+# ── Schema ───────────────────────────────────────────────────────
+PROTO_MAP = {6: 'TCP', 17: 'UDP', 1: 'ICMP', 58: 'ICMPv6'}
+fields    = ['ts','src_ip','dst_ip','proto','proto_num',
+             'src_port','dst_port','length','tcp_flags','ip_version']
+schema    = pa.schema([
+    ('ts',         pa.float64()),
+    ('src_ip',     pa.string()),
+    ('dst_ip',     pa.string()),
+    ('proto',      pa.string()),
+    ('proto_num',  pa.int32()),
+    ('src_port',   pa.int32()),
+    ('dst_port',   pa.int32()),
+    ('length',     pa.int32()),
+    ('tcp_flags',  pa.int32()),
+    ('ip_version', pa.int32()),
+])
+
+def flush_chunk(rows, chunk_idx):
+    path = f'{DATA_DIR}/{TRACE_DATE}_chunk_{chunk_idx:04d}.parquet'
+    tbl  = pa.Table.from_pydict(
+        {f: [r[i] for r in rows] for i, f in enumerate(fields)},
+        schema=schema
+    )
+    pq.write_table(tbl, path)
+    return path
+
+# ── Parse ────────────────────────────────────────────────────────
+rows, errors, chunk_idx, total_pkts = [], 0, 0, 0
+chunk_files = []
+t0 = time.time()
+
+print(f'\n[{time.strftime("%H:%M:%S")}] Parsing...')
+
+with open(PCAP_FILE, 'rb') as f:
+    for ts, buf in dpkt.pcap.Reader(f):
+        try:
+            eth = dpkt.ethernet.Ethernet(buf)
+            sport, dport, tcp_flags = 0, 0, 0
+
+            if isinstance(eth.data, dpkt.ip.IP):
+                ip        = eth.data
+                src_ip    = socket.inet_ntoa(ip.src)
+                dst_ip    = socket.inet_ntoa(ip.dst)
+                ip_len    = ip.len
+                proto_num = ip.p
+                ip_ver    = 4
+            elif isinstance(eth.data, dpkt.ip6.IP6):
+                ip        = eth.data
+                src_ip    = socket.inet_ntop(socket.AF_INET6, ip.src)
+                dst_ip    = socket.inet_ntop(socket.AF_INET6, ip.dst)
+                ip_len    = ip.plen
+                proto_num = ip.nxt
+                ip_ver    = 6
+            else:
+                continue
+
+            if isinstance(ip.data, dpkt.tcp.TCP):
+                sport, dport, tcp_flags = ip.data.sport, ip.data.dport, ip.data.flags
+            elif isinstance(ip.data, dpkt.udp.UDP):
+                sport, dport = ip.data.sport, ip.data.dport
+
+            rows.append((float(ts), src_ip, dst_ip,
+                         PROTO_MAP.get(proto_num, str(proto_num)),
+                         proto_num, sport, dport, ip_len,
+                         tcp_flags, ip_ver))
+            total_pkts += 1
+
+            if len(rows) >= CHUNK_SIZE:
+                path = flush_chunk(rows, chunk_idx)
+                chunk_files.append(path)
+                elapsed = time.time() - t0
+                print(f'[{time.strftime("%H:%M:%S")}] chunk {chunk_idx:04d} — '
+                      f'{total_pkts:,} pkts — {total_pkts/elapsed:,.0f} pkts/sec',
+                      flush=True)
+                rows      = []
+                chunk_idx += 1
+
+        except Exception:
+            errors += 1
+
+if rows:
+    path = flush_chunk(rows, chunk_idx)
+    chunk_files.append(path)
+    rows = []
+
+elapsed = time.time() - t0
+print(f'\n[{time.strftime("%H:%M:%S")}] Parse done')
+print(f'  Packets    : {total_pkts:,}')
+print(f'  Throughput : {total_pkts/elapsed:,.0f} pkts/sec')
+print(f'  Chunks     : {len(chunk_files)}')
+print(f'  Errors     : {errors:,}')
+print(f'  Duration   : {elapsed:.1f}s')
+print(f'\nNext step:')
+print(f'  python3 /workspace/scripts/chunks_to_parquet.py')

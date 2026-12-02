@@ -29,7 +29,7 @@ services:
     deploy:
       resources:
         limits:
-          memory: 16g
+          memory: 80g
 
   # ── Optional: lightweight SQL UI for DuckDB exploration ─────────
   # Uncomment if you want a browser-based SQL interface
