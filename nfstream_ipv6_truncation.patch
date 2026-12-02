@@ -1,0 +1,23 @@
+diff --git a/nfstream/engine/lib_engine.c b/nfstream/engine/lib_engine.c
+index 842ff91..de262e3 100644
+--- a/nfstream/engine/lib_engine.c
++++ b/nfstream/engine/lib_engine.c
+@@ -382,7 +382,7 @@ static int packet_get_ipv6_info(uint16_t vlan_id, ndpi_packet_tunnel tunnel_id,
+   uint8_t l4proto = iph6->ip6_hdr.ip6_un1_nxt;
+   uint16_t ip_len = ntohs(iph6->ip6_hdr.ip6_un1_plen);
+   const uint8_t *l4ptr = (((const uint8_t *) iph6) + sizeof(struct ndpi_ipv6hdr));
+-  if (ipsize < sizeof(struct ndpi_ipv6hdr) + ip_len) return 0;
++  /* truncated captures: tolerate caplen < plen, as done for IPv4 (tot_len) */
+   if (ndpi_handle_ipv6_extension_headers(ipsize - sizeof(struct ndpi_ipv6hdr), &l4ptr, &ip_len, &l4proto) != 0) {
+     return 0;
+   }
+@@ -718,7 +718,7 @@ static int packet_process(int datalink_type, uint32_t caplen, uint32_t len, cons
+     iph6 = (struct ndpi_ipv6hdr *)&packet[ip_offset];
+     proto = iph6->ip6_hdr.ip6_un1_nxt;
+     ip_len = ntohs(iph6->ip6_hdr.ip6_un1_plen);
+-    if (caplen < (ip_offset + sizeof(struct ndpi_ipv6hdr) + ntohs(iph6->ip6_hdr.ip6_un1_plen))) return 0;
++    /* truncated captures: tolerate caplen < plen, as done for IPv4 */
+ 
+     const uint8_t *l4ptr = (((const uint8_t *) iph6) + sizeof(struct ndpi_ipv6hdr));
+     uint16_t ipsize = caplen - ip_offset;
+

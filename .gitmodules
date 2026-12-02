@@ -1,0 +1,3 @@
+[submodule "third_party/nfstream"]
+	path = third_party/nfstream
+	url = https://github.com/nfstream/nfstream.git
